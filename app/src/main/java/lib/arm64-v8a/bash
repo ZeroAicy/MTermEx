@@ -55,4 +55,6 @@ $lib_dir/libproot.so \
 			--link2symlink \
 			--bind=$PROOT_TMP_DIR:/linkerconfig \
 			--bind=$BASEDIR:/data/data/com.termux \
+			-b /linkerconfig/ld.config.txt \
+			-b /linkerconfig/com.android.art/ld.config.txt \
 			$TERMUX__ROOTFS/usr/bin/login "$@"
